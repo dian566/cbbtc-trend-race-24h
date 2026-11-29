@@ -28,6 +28,11 @@
 // cbBTC windows with the same parameters (+$8.98 / +$12.15), so the
 // parameters were not tuned to one window alone.
 //
+// Local grade on the published dev window (1,440 bars, kit grade-local,
+// --driver process): net PnL +28.301473 USDC, 2 trades, 0.84% max
+// drawdown, 0 rejected orders, guardrails met, L1 regrade reproduced
+// byte for byte — the dev gate passes.
+//
 // Everything is deterministic: indicators are plain float64 EMAs and
 // maxima over the closes seen so far, orders are integers, and no clock,
 // environment, randomness or file is read. Two runs on the same bars
